@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-15T03:12:26.666162",
+  "timestamp": "2026-11-22T03:12:12.702319",
   "threshold_ms": 2000,
   "total_measurements": 19,
   "passed_count": 19,
@@ -8,103 +8,103 @@
   "measurements": [
     {
       "label": "夢 10件",
-      "ms": 60,
+      "ms": 68,
       "threshold_ms": 30000,
       "passed": true
     },
     {
       "label": "目標 100件",
-      "ms": 110,
+      "ms": 114,
       "threshold_ms": 30000,
       "passed": true
     },
     {
       "label": "タスク 1000件",
-      "ms": 360,
+      "ms": 305,
       "threshold_ms": 30000,
       "passed": true
     },
     {
       "label": "活動ログ 10000件",
-      "ms": 765,
+      "ms": 680,
       "threshold_ms": 30000,
       "passed": true
     },
     {
       "label": "書籍 100件",
-      "ms": 20,
+      "ms": 14,
       "threshold_ms": 30000,
       "passed": true
     },
     {
       "label": "通知 500件",
-      "ms": 33,
-      "threshold_ms": 30000,
-      "passed": true
-    },
-    {
-      "label": "ストリーク計算",
-      "ms": 73,
-      "threshold_ms": 2000,
-      "passed": true
-    },
-    {
-      "label": "自己ベスト計算",
-      "ms": 123,
-      "threshold_ms": 2000,
-      "passed": true
-    },
-    {
-      "label": "日別アクティビティ",
-      "ms": 58,
-      "threshold_ms": 2000,
-      "passed": true
-    },
-    {
-      "label": "月別アクティビティ",
-      "ms": 479,
-      "threshold_ms": 2000,
-      "passed": true
-    },
-    {
-      "label": "年別アクティビティ",
-      "ms": 134,
-      "threshold_ms": 2000,
-      "passed": true
-    },
-    {
-      "label": "実績判定",
-      "ms": 58,
-      "threshold_ms": 2000,
-      "passed": true
-    },
-    {
-      "label": "エクスポート（1000ログ+50書籍）",
       "ms": 28,
       "threshold_ms": 30000,
       "passed": true
     },
     {
+      "label": "ストリーク計算",
+      "ms": 30,
+      "threshold_ms": 2000,
+      "passed": true
+    },
+    {
+      "label": "自己ベスト計算",
+      "ms": 48,
+      "threshold_ms": 2000,
+      "passed": true
+    },
+    {
+      "label": "日別アクティビティ",
+      "ms": 19,
+      "threshold_ms": 2000,
+      "passed": true
+    },
+    {
+      "label": "月別アクティビティ",
+      "ms": 155,
+      "threshold_ms": 2000,
+      "passed": true
+    },
+    {
+      "label": "年別アクティビティ",
+      "ms": 42,
+      "threshold_ms": 2000,
+      "passed": true
+    },
+    {
+      "label": "実績判定",
+      "ms": 31,
+      "threshold_ms": 2000,
+      "passed": true
+    },
+    {
+      "label": "エクスポート（1000ログ+50書籍）",
+      "ms": 14,
+      "threshold_ms": 30000,
+      "passed": true
+    },
+    {
       "label": "インポート（同データ）",
-      "ms": 161,
+      "ms": 133,
       "threshold_ms": 30000,
       "passed": true
     },
     {
       "label": "全削除（500ログ+200通知）",
-      "ms": 39,
+      "ms": 36,
       "threshold_ms": 30000,
       "passed": true
     },
     {
       "label": "existsByDedupKey × 500回",
-      "ms": 40,
+      "ms": 35,
       "threshold_ms": 30000,
       "passed": true
     },
     {
       "label": "リマインダーチェック（500件）",
-      "ms": 92,
+      "ms": 74,
       "threshold_ms": 30000,
       "passed": true
     },
