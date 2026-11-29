@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-22T03:12:36.630680",
+  "timestamp": "2026-11-29T03:12:30.407715",
   "test_type": "concurrent_access",
   "total_measurements": 8,
   "passed_count": 8,
@@ -8,13 +8,13 @@
   "measurements": [
     {
       "label": "Stripe同時 50件",
-      "ms": 720,
+      "ms": 726,
       "threshold_ms": 5000,
       "passed": true
     },
     {
       "label": "Checkout同時 50件",
-      "ms": 711,
+      "ms": 715,
       "threshold_ms": 5000,
       "passed": true
     },
@@ -26,31 +26,31 @@
     },
     {
       "label": "同時INSERT 100件",
-      "ms": 22,
-      "threshold_ms": 3000,
-      "passed": true
-    },
-    {
-      "label": "読み書き同時 100件",
-      "ms": 43,
-      "threshold_ms": 3000,
-      "passed": true
-    },
-    {
-      "label": "エクスポート/インポート競合",
       "ms": 29,
       "threshold_ms": 3000,
       "passed": true
     },
     {
+      "label": "読み書き同時 100件",
+      "ms": 63,
+      "threshold_ms": 3000,
+      "passed": true
+    },
+    {
+      "label": "エクスポート/インポート競合",
+      "ms": 42,
+      "threshold_ms": 3000,
+      "passed": true
+    },
+    {
       "label": "全エラー 20件",
-      "ms": 8,
+      "ms": 9,
       "threshold_ms": 5000,
       "passed": true
     },
     {
       "label": "タイムアウト混在 9件",
-      "ms": 15002,
+      "ms": 15003,
       "threshold_ms": 17000,
       "passed": true
     }
