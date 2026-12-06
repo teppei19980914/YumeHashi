@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-29T03:12:04.768940",
+  "timestamp": "2026-12-06T03:12:10.842642",
   "threshold_ms": 2000,
   "total_measurements": 19,
   "passed_count": 19,
@@ -8,73 +8,73 @@
   "measurements": [
     {
       "label": "夢 10件",
-      "ms": 77,
+      "ms": 50,
       "threshold_ms": 30000,
       "passed": true
     },
     {
       "label": "目標 100件",
-      "ms": 123,
+      "ms": 81,
       "threshold_ms": 30000,
       "passed": true
     },
     {
       "label": "タスク 1000件",
-      "ms": 478,
+      "ms": 216,
       "threshold_ms": 30000,
       "passed": true
     },
     {
       "label": "活動ログ 10000件",
-      "ms": 1021,
+      "ms": 494,
       "threshold_ms": 30000,
       "passed": true
     },
     {
       "label": "書籍 100件",
-      "ms": 14,
+      "ms": 15,
       "threshold_ms": 30000,
       "passed": true
     },
     {
       "label": "通知 500件",
-      "ms": 45,
+      "ms": 25,
       "threshold_ms": 30000,
       "passed": true
     },
     {
       "label": "ストリーク計算",
-      "ms": 54,
+      "ms": 68,
       "threshold_ms": 2000,
       "passed": true
     },
     {
       "label": "自己ベスト計算",
-      "ms": 76,
+      "ms": 108,
       "threshold_ms": 2000,
       "passed": true
     },
     {
       "label": "日別アクティビティ",
-      "ms": 31,
+      "ms": 66,
       "threshold_ms": 2000,
       "passed": true
     },
     {
       "label": "月別アクティビティ",
-      "ms": 256,
+      "ms": 447,
       "threshold_ms": 2000,
       "passed": true
     },
     {
       "label": "年別アクティビティ",
-      "ms": 69,
+      "ms": 126,
       "threshold_ms": 2000,
       "passed": true
     },
     {
       "label": "実績判定",
-      "ms": 32,
+      "ms": 56,
       "threshold_ms": 2000,
       "passed": true
     },
@@ -86,37 +86,37 @@
     },
     {
       "label": "インポート（同データ）",
-      "ms": 195,
+      "ms": 108,
       "threshold_ms": 30000,
       "passed": true
     },
     {
       "label": "全削除（500ログ+200通知）",
-      "ms": 52,
+      "ms": 27,
       "threshold_ms": 30000,
       "passed": true
     },
     {
       "label": "existsByDedupKey × 500回",
-      "ms": 54,
+      "ms": 27,
       "threshold_ms": 30000,
       "passed": true
     },
     {
       "label": "リマインダーチェック（500件）",
-      "ms": 117,
+      "ms": 60,
       "threshold_ms": 30000,
       "passed": true
     },
     {
       "label": "未読カウント（500件中）",
-      "ms": 6,
+      "ms": 4,
       "threshold_ms": 30000,
       "passed": true
     },
     {
       "label": "SQL SUM（10000件）",
-      "ms": 1,
+      "ms": 0,
       "threshold_ms": 30000,
       "passed": true
     }
