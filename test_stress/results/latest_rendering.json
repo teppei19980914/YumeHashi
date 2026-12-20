@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-13T17:11:59.525256",
+  "timestamp": "2026-12-20T09:07:46.518192",
   "test_type": "rendering",
   "total_measurements": 12,
   "passed_count": 12,
@@ -8,73 +8,73 @@
   "measurements": [
     {
       "label": "ガントチャート初回描画",
-      "ms": 471,
+      "ms": 271,
       "threshold_ms": 2000,
       "passed": true
     },
     {
       "label": "ガントチャート水平スクロール×10",
-      "ms": 96,
+      "ms": 75,
       "threshold_ms": 2000,
       "passed": true
     },
     {
       "label": "ガントチャート垂直スクロール×10",
-      "ms": 40,
+      "ms": 36,
       "threshold_ms": 2000,
       "passed": true
     },
     {
       "label": "ガントチャート再描画 10→200",
-      "ms": 73,
+      "ms": 43,
       "threshold_ms": 2000,
       "passed": true
     },
     {
       "label": "星座初回描画 50星",
-      "ms": 18,
+      "ms": 14,
       "threshold_ms": 2000,
       "passed": true
     },
     {
       "label": "星座再描画 0→50点灯",
-      "ms": 5,
+      "ms": 4,
       "threshold_ms": 2000,
       "passed": true
     },
     {
       "label": "本棚初回描画 200冊",
-      "ms": 83,
+      "ms": 58,
       "threshold_ms": 2000,
       "passed": true
     },
     {
       "label": "本棚高速スクロール",
-      "ms": 181,
+      "ms": 150,
       "threshold_ms": 2000,
       "passed": true
     },
     {
       "label": "1000行ListTile初回描画",
-      "ms": 90,
+      "ms": 70,
       "threshold_ms": 2000,
       "passed": true
     },
     {
       "label": "1000行高速スクロール",
-      "ms": 639,
+      "ms": 515,
       "threshold_ms": 2000,
       "passed": true
     },
     {
       "label": "テーマ切替 dark→light",
-      "ms": 97,
+      "ms": 81,
       "threshold_ms": 2000,
       "passed": true
     },
     {
       "label": "テーマ切替 light→dark",
-      "ms": 58,
+      "ms": 47,
       "threshold_ms": 2000,
       "passed": true
     }

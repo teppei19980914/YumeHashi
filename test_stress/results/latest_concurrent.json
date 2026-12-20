@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-13T17:12:20.483227",
+  "timestamp": "2026-12-20T09:08:06.370962",
   "test_type": "concurrent_access",
   "total_measurements": 8,
   "passed_count": 8,
@@ -8,43 +8,43 @@
   "measurements": [
     {
       "label": "Stripe同時 50件",
-      "ms": 727,
+      "ms": 720,
       "threshold_ms": 5000,
       "passed": true
     },
     {
       "label": "Checkout同時 50件",
-      "ms": 719,
+      "ms": 712,
       "threshold_ms": 5000,
       "passed": true
     },
     {
       "label": "低速API 10件",
-      "ms": 1103,
+      "ms": 1104,
       "threshold_ms": 15000,
       "passed": true
     },
     {
       "label": "同時INSERT 100件",
-      "ms": 41,
+      "ms": 18,
       "threshold_ms": 3000,
       "passed": true
     },
     {
       "label": "読み書き同時 100件",
-      "ms": 73,
+      "ms": 40,
       "threshold_ms": 3000,
       "passed": true
     },
     {
       "label": "エクスポート/インポート競合",
-      "ms": 52,
+      "ms": 29,
       "threshold_ms": 3000,
       "passed": true
     },
     {
       "label": "全エラー 20件",
-      "ms": 11,
+      "ms": 8,
       "threshold_ms": 5000,
       "passed": true
     },
